@@ -1,0 +1,16 @@
+frame,timestamp,id,x,y,equipo
+0,0.0,robot_aliado_1,100,150,aliado
+0,0.0,robot_aliado_2,200,180,aliado
+0,0.0,robot_rival_1,400,150,rival
+0,0.0,robot_rival_2,350,200,rival
+0,0.0,balon,250,165,balon
+1,0.033,robot_aliado_1,102,151,aliado
+1,0.033,robot_aliado_2,198,182,aliado
+1,0.033,robot_rival_1,398,148,rival
+1,0.033,robot_rival_2,352,198,rival
+1,0.033,balon,245,160,balon
+2,0.066,robot_aliado_1,105,153,aliado
+2,0.066,robot_aliado_2,195,185,aliado
+2,0.066,robot_rival_1,395,145,rival
+2,0.066,robot_rival_2,355,195,rival
+2,0.066,balon,240,155,balon
